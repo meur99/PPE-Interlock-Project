@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+streamlit>=1.37
+streamlit-webrtc
+av
+numpy
+pandas
